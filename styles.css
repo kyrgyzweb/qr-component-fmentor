@@ -1,0 +1,27 @@
+:root {
+    font-size: 0.9375rem;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(212, 45%, 89%);
+}
+
+
+.qr-card {
+    box-sizing: inherit;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    width: 320px;
+    height: 499px;
+    padding: 1em 1em 2.2em;
+    background-color: hsl(0, 0%, 100%);
+
+}
+
+img {
+    width: 288px;
+    height: 288px;
+}
