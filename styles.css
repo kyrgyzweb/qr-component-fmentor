@@ -1,27 +1,56 @@
+
+  
 :root {
     font-size: 0.9375rem;
     box-sizing: border-box;
+    font-family: Outfit;
+    
 }
 
 body {
+    width: 1440px;
+    min-height: 100vh;
     background-color: hsl(212, 45%, 89%);
+}
+
+.layout {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 
 .qr-card {
     box-sizing: inherit;
-    display: flex;
-    flex-flow: row wrap;
-    justify-content: center;
-    align-items: center;
-    width: 320px;
-    height: 499px;
-    padding: 1em 1em 2.2em;
+    width: 288px;
+    height: 443px;
     background-color: hsl(0, 0%, 100%);
+    border-radius: 20px;
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 16px;
 
+}
+.text {
+    margin-top: 24px;
+    padding-bottom: 40px;
 }
 
 img {
     width: 288px;
     height: 288px;
+    border-radius: 10px;
+}
+
+.text h2 {
+    font-size: 22px;
+    text-align: center;
+    line-height: 1;
+    margin-bottom: 16px;
+}
+.text p {
+    font-size: 15px;
+    line-height: 1;
+    text-align: center;
 }
